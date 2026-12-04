@@ -213,35 +213,3 @@ window.YX = (function () {
     initReveal: initReveal
   };
 })();
-
-/* 生日那一页的暗门：敲 1115，或连点页脚五下。 */
-(function () {
-  var TARGET = "birthday.html";
-  var here = location.pathname.split("/").pop() || "index.html";
-  if (here === TARGET) return;
-
-  function go() { location.href = TARGET; }
-
-  /* 1) 键盘敲 1115 */
-  var buf = "";
-  document.addEventListener("keydown", function (e) {
-    if (e.ctrlKey || e.metaKey || e.altKey) return;
-    var t = e.target;
-    if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable)) return;
-    if (!e.key || e.key.length !== 1) return;
-    if (!/\d/.test(e.key)) { buf = ""; return; }
-    buf = (buf + e.key).slice(-4);
-    if (buf === "1115") { buf = ""; go(); }
-  });
-
-  /* 2) 页脚连点五下 */
-  var taps = 0, timer = null;
-  document.addEventListener("click", function (e) {
-    if (!e.target.closest) return;
-    if (!(e.target.closest(".footer") || e.target.closest("footer"))) return;
-    taps++;
-    clearTimeout(timer);
-    timer = setTimeout(function () { taps = 0; }, 900);
-    if (taps >= 5) { taps = 0; go(); }
-  }, true);
-})();
