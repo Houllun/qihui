@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>期会 — 一个不爱赶路的人的个人庭院</title>
+    <link>https://houlun.link/</link>
+    <description>期会是侯仑的个人博客：行走、日常、光影与书桌。慢一点，也算一种进度。</description>
+    <language>zh-CN</language>
+    <managingEditor>js7379@qq.com (侯仑)</managingEditor>
+    <lastBuildDate>Wed, 04 Nov 2026 09:00:00 +0800</lastBuildDate>
+    <atom:link href="https://houlun.link/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>2024 年底装的那台机器</title>
+      <link>https://houlun.link/post/?slug=build-2024</link>
+      <guid isPermaLink="false">yanxia:build-2024</guid>
+      <category>折腾</category>
+      <pubDate>Wed, 04 Nov 2026 09:00:00 +0800</pubDate>
+      <description>4070、32G、1T，下单那阵子内存和硬盘刚开始涨。</description>
+    </item>
+
+    <item>
+      <title>杨妃出浴，在温州只活了一季</title>
+      <link>https://houlun.link/post/?slug=peony-yangfei</link>
+      <guid isPermaLink="false">yanxia:peony-yangfei</guid>
+      <category>阳台</category>
+      <pubDate>Tue, 03 Nov 2026 09:00:00 +0800</pubDate>
+      <description>品种叫「杨妃出浴」，买回来带三个花苞，只开了一个。</description>
+    </item>
+
+    <item>
+      <title>黑屏排查，一路排到固态</title>
+      <link>https://houlun.link/post/?slug=black-screen</link>
+      <guid isPermaLink="false">yanxia:black-screen</guid>
+      <category>折腾</category>
+      <pubDate>Mon, 02 Nov 2026 09:00:00 +0800</pubDate>
+      <description>屏幕一黑，风扇还在转，声音照旧。查了一个多月，最后不是显卡。</description>
+    </item>
+
+    <item>
+      <title>在码头上等一班船</title>
+      <link>https://houlun.link/post/?slug=harbor-afternoon</link>
+      <guid isPermaLink="false">yanxia:harbor-afternoon</guid>
+      <category>行走</category>
+      <pubDate>Sun, 01 Nov 2026 09:00:00 +0800</pubDate>
+      <description>到码头的时候离发船还有一个多小时。船停在岸边，船头朝着对岸，云压在山上面。</description>
+    </item>
+
+    <item>
+      <title>草地上的一把椅子</title>
+      <link>https://houlun.link/post/?slug=chair-in-grass</link>
+      <guid isPermaLink="false">yanxia:chair-in-grass</guid>
+      <category>日常</category>
+      <pubDate>Fri, 30 Oct 2026 09:00:00 +0800</pubDate>
+      <description>老楼墙根底下，一把青绿色的铁椅子，椅面上摆着几盆花。</description>
+    </item>
+
+    <item>
+      <title>水面把光揉碎了</title>
+      <link>https://houlun.link/post/?slug=ripple-gold</link>
+      <guid isPermaLink="false">yanxia:ripple-gold</guid>
+      <category>光影</category>
+      <pubDate>Wed, 28 Oct 2026 09:00:00 +0800</pubDate>
+      <description>太阳压得低的时候，水面会变成另一种东西。</description>
+    </item>
+
+    <item>
+      <title>家里跑过的那几个服务</title>
+      <link>https://houlun.link/post/?slug=home-services</link>
+      <guid isPermaLink="false">yanxia:home-services</guid>
+      <category>折腾</category>
+      <pubDate>Mon, 26 Oct 2026 09:00:00 +0800</pubDate>
+      <description>可道云、Komga、ddns-go、宝塔，装过一遍，最后留下的不多。</description>
+    </item>
+
+    <item>
+      <title>温州这地方能养什么</title>
+      <link>https://houlun.link/post/?slug=what-grows-here</link>
+      <guid isPermaLink="false">yanxia:what-grows-here</guid>
+      <category>阳台</category>
+      <pubDate>Thu, 22 Oct 2026 09:00:00 +0800</pubDate>
+      <description>晴天少、雨天多、冬天湿冷、夏天闷。人待着还行，植物不一定。</description>
+    </item>
+
+    <item>
+      <title>坐在水边的一晚</title>
+      <link>https://houlun.link/post/?slug=waterside-night</link>
+      <guid isPermaLink="false">yanxia:waterside-night</guid>
+      <category>行走</category>
+      <pubDate>Mon, 19 Oct 2026 09:00:00 +0800</pubDate>
+      <description>到的时候天已经擦黑。木屋架在水面上，屋顶的茅草压得很低，像有人替你把声音也一起收了起来。</description>
+    </item>
+
+    <item>
+      <title>PDF 转图片，为什么要自己写</title>
+      <link>https://houlun.link/post/?slug=pdf-tool</link>
+      <guid isPermaLink="false">yanxia:pdf-tool</guid>
+      <category>折腾</category>
+      <pubDate>Wed, 14 Oct 2026 09:00:00 +0800</pubDate>
+      <description>网上的工具要么加水印，要么一次只能转几页。后来自己写了一个。</description>
+    </item>
+
+    <item>
+      <title>罐头盒当花盆</title>
+      <link>https://houlun.link/post/?slug=tin-can-pots</link>
+      <guid isPermaLink="false">yanxia:tin-can-pots</guid>
+      <category>阳台</category>
+      <pubDate>Fri, 09 Oct 2026 09:00:00 +0800</pubDate>
+      <description>铁皮剪开，边上卷一下，底下用钉子敲三个孔。</description>
+    </item>
+
+    <item>
+      <title>飞机很小，天空很大</title>
+      <link>https://houlun.link/post/?slug=small-plane</link>
+      <guid isPermaLink="false">yanxia:small-plane</guid>
+      <category>光影</category>
+      <pubDate>Tue, 06 Oct 2026 09:00:00 +0800</pubDate>
+      <description>等红灯的时候抬头，看见一架很小的飞机正从头顶飞过去，小到像谁用铅笔在蓝纸上点了一下。</description>
+    </item>
+
+    <item>
+      <title>雾里的路灯</title>
+      <link>https://houlun.link/post/?slug=foggy-lamps</link>
+      <guid isPermaLink="false">yanxia:foggy-lamps</guid>
+      <category>日常</category>
+      <pubDate>Mon, 21 Sep 2026 09:00:00 +0800</pubDate>
+      <description>出了地铁站才发现起了雾。路灯一盏一盏亮着，光在雾里散成一团一团，像被人用手掌捂住的蜡烛。</description>
+    </item>
+
+    <item>
+      <title>九里香开了</title>
+      <link>https://houlun.link/post/?slug=jasmine</link>
+      <guid isPermaLink="false">yanxia:jasmine</guid>
+      <category>日常</category>
+      <pubDate>Tue, 08 Sep 2026 09:00:00 +0800</pubDate>
+      <description>楼下那排九里香开了。白花很小，藏在深绿色的叶子中间，白天路过几乎闻不到什么。</description>
+    </item>
+
+    <item>
+      <title>仰头看一棵树</title>
+      <link>https://houlun.link/post/?slug=look-up</link>
+      <guid isPermaLink="false">yanxia:look-up</guid>
+      <category>光影</category>
+      <pubDate>Mon, 24 Aug 2026 09:00:00 +0800</pubDate>
+      <description>仰头看树是一件很费脖子的事，但值得。主干很粗，枝条从右边一路铺开，在天空里分出无数细小的岔。</description>
+    </item>
+
+    <item>
+      <title>一杯冰咖啡的下午</title>
+      <link>https://houlun.link/post/?slug=iced-coffee</link>
+      <guid isPermaLink="false">yanxia:iced-coffee</guid>
+      <category>书桌</category>
+      <pubDate>Sun, 02 Aug 2026 09:00:00 +0800</pubDate>
+      <description>下午三点，咖啡馆里只剩我一个客人。冰块还没化，奶和咖啡在杯子里慢慢绕成大理石的花纹。</description>
+    </item>
+
+    <item>
+      <title>黄昏的电线</title>
+      <link>https://houlun.link/post/?slug=dusk-wires</link>
+      <guid isPermaLink="false">yanxia:dusk-wires</guid>
+      <category>行走</category>
+      <pubDate>Wed, 15 Jul 2026 09:00:00 +0800</pubDate>
+      <description>从县城回市里，车开到一半，天忽然烧起来了。先是云底泛橘，接着整片西边都成了橙红色。</description>
+    </item>
+
+    <item>
+      <title>云像要落下来</title>
+      <link>https://houlun.link/post/?slug=cloud</link>
+      <guid isPermaLink="false">yanxia:cloud</guid>
+      <category>光影</category>
+      <pubDate>Sun, 28 Jun 2026 09:00:00 +0800</pubDate>
+      <description>那天的云大得不像话。从地面看上去，它几乎占了整个天，边缘还在不停地翻。</description>
+    </item>
+
+  </channel>
+</rss>

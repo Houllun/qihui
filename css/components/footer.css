@@ -1,0 +1,35 @@
+/* yx-footer — 默认单行极简页脚；footer--message 时才多一句居中寄语 */
+.footer{background:var(--paper);border-top:1px solid var(--line);padding:56px 0 44px}
+
+.footer-bottom{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  font-size:var(--fs-xs);letter-spacing:.04em;color:var(--ink-70);
+}
+.footer-bottom a{color:var(--ink-70);text-decoration:none}
+.footer-bottom a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+
+/* 带寄语的变体（game.html）：轻微呼吸，3.6s 一循环 */
+.footer--message{padding:96px 0 56px}
+.footer-message{
+  margin:0 auto;max-width:22em;text-align:center;
+  font-family:var(--serif);font-size:clamp(19px,2.2vw,24px);
+  font-weight:500;line-height:1.95;letter-spacing:.06em;
+  color:var(--accent-ink);
+  text-wrap:balance;
+}
+@keyframes yx-footer-breathe{
+  0%,100%{opacity:.6}
+  50%{opacity:1}
+}
+.footer-message--breathe{animation:yx-footer-breathe 3.6s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){
+  .footer-message--breathe{animation:none;opacity:1}
+}
+.footer--message .footer-bottom{margin-top:56px}
+
+@media (max-width:560px){
+  .footer{padding:44px 0 34px}
+  .footer--message{padding:72px 0 44px}
+  .footer-message{font-size:19px;letter-spacing:.04em}
+  .footer--message .footer-bottom{margin-top:52px}
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-base="../">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>关于 — 期会</title>
+<meta name="description" content="关于期会与作者侯仑。">
+<link rel="stylesheet" href="../css/screen.css">
+<link rel="icon" href="../favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg?v=2">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png?v=2">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f0f10" media="(prefers-color-scheme: dark)">
+<link rel="alternate" type="application/rss+xml" title="期会" href="../feed.xml">
+<script>
+  (function () {
+    var t = null;
+    var m = /[?&]theme=(dark|light)/.exec(location.search);
+    if (m) t = m[1];
+    if (!t) { try { t = localStorage.getItem("yx-theme"); } catch (e) {} }
+    if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", t);
+    document.documentElement.classList.add("js");
+  })();
+</script>
+</head>
+<body id="top">
+
+<a class="sr-only" href="#main">跳到正文</a>
+<yx-nav current="about"></yx-nav>
+<yx-search></yx-search>
+
+<main id="main">
+
+  <section class="about-page">
+    <div class="wrap">
+      <div class="about-hero">
+        <figure class="about-portrait reveal">
+          <div class="portrait-frame">
+            <img src="../assets/img/jasmine.jpg" alt="九里香的白花与深绿色的叶子" width="1800" height="1349">
+          </div>
+          <figcaption>楼下的九里香 · 2026 年 9 月</figcaption>
+        </figure>
+        <div class="reveal">
+          <p class="eyebrow">关于 · 期会</p>
+          <h1 class="h1">关于期会</h1>
+          <div class="about-prose" style="margin-top:26px">
+            <p>我叫侯仑，写作者，做媒介研究，也拍一点照片。住在南方一座潮湿的小城，一年里大概有三个月在下雨。</p>
+            <p>这个站叫「期会」，是约好再见的意思。以前和一个朋友在车站分别，说下次见面，谁也不许食言；后来我们各自去了很远的城市，见面从一年一次慢慢变成两年一次。写下这些慢的东西，就是想给那些约好的再见留一个地方。</p>
+            <p>所以我在这里写一些很慢的东西：走一段路、看一棵树、把一杯咖啡喝完。它们不构成观点，也谈不上结论，只是我确实在那儿待过。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-block reveal">
+        <div class="k">现在</div>
+        <div class="v">
+          <ul>
+            <li><b>在写</b><span>一本关于小城书店的稿子。进度很慢，但每天都在往前挪一点。</span></li>
+            <li><b>在读</b><span>《我们仨》，第三次读，还是会停在同一页上。</span></li>
+            <li><b>在走</b><span>周末去城郊的湿地，看水鸟换羽毛。</span></li>
+            <li><b>在听</b><span>巴赫的无伴奏大提琴，第六组曲，翻来覆去。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<yx-footer></yx-footer>
+
+<script defer src="../js/data.js"></script>
+<script defer src="../js/lib.js"></script>
+<script defer src="../js/anim-text.js"></script>
+<script defer src="../js/components/yx-logo.js"></script>
+<script defer src="../js/components/yx-nav.js"></script>
+<script defer src="../js/components/yx-search.js"></script>
+<script defer src="../js/components/yx-footer.js"></script>
+<script defer src="../js/pages/about.js"></script>
+</body>
+</html>

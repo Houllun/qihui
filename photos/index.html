@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-base="../">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>影像 — 期会</title>
+<meta name="description" content="期会的影像集：湿地、云、飞机、黄昏、雾、花与一杯冰咖啡。">
+<link rel="stylesheet" href="../css/screen.css">
+<link rel="icon" href="../favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg?v=2">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png?v=2">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f0f10" media="(prefers-color-scheme: dark)">
+<link rel="alternate" type="application/rss+xml" title="期会" href="../feed.xml">
+<script>
+  (function () {
+    var t = null;
+    var m = /[?&]theme=(dark|light)/.exec(location.search);
+    if (m) t = m[1];
+    if (!t) { try { t = localStorage.getItem("yx-theme"); } catch (e) {} }
+    if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", t);
+    document.documentElement.classList.add("js");
+  })();
+</script>
+</head>
+<body id="top">
+
+<a class="sr-only" href="#main">跳到正文</a>
+<yx-nav current="photos"></yx-nav>
+<yx-search></yx-search>
+
+<main id="main">
+
+  <section class="gallery-head">
+    <div class="wrap">
+      <p class="eyebrow">影像 · 18 张</p>
+      <h1 class="h1">拍下来的，比写下来的多。</h1>
+      <p class="lede">这些照片大多是在散步、回家或者等红灯的时候拍的。</p>
+    </div>
+  </section>
+
+  <section class="gallery">
+    <div class="wrap">
+      <yx-photo-timeline></yx-photo-timeline>
+    </div>
+  </section>
+
+  <section class="section tight">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">配文</p>
+          <h2 class="h2">照片背后的那几篇</h2>
+        </div>
+        <a class="link-more" href="../archive/">全部文章</a>
+      </div>
+      <yx-post-list mode="latest" limit="4"></yx-post-list>
+    </div>
+  </section>
+
+</main>
+
+<yx-footer></yx-footer>
+
+<script defer src="../js/data.js"></script>
+<script defer src="../js/lib.js"></script>
+<script defer src="../js/anim-text.js"></script>
+<script defer src="../js/components/yx-logo.js"></script>
+<script defer src="../js/components/yx-nav.js"></script>
+<script defer src="../js/components/yx-search.js"></script>
+<script defer src="../js/components/yx-footer.js"></script>
+<script defer src="../js/components/yx-photo-timeline.js"></script>
+<script defer src="../js/components/yx-post-list.js"></script>
+<script defer src="../js/pages/photos.js"></script>
+</body>
+</html>

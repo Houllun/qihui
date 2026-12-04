@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<title>正在跳转 — 期会</title>
+<script>
+  (function () {
+    var to = (location.protocol === "file:") ? "game/index.html" : "game/";
+    location.replace(to + location.search + location.hash);
+  })();
+</script>
+</head>
+<body>
+<p>这一页搬到了 <a href="game/">/game/</a>，正在跳转。</p>
+</body>
+</html>

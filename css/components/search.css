@@ -1,0 +1,36 @@
+/* yx-search — 全屏搜索面板 */
+.search-panel{
+  position:fixed;inset:0;z-index:200;display:none;
+  background:color-mix(in srgb,var(--paper) 92%,transparent);
+  -webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);
+  padding:calc(var(--nav-h) + 40px) var(--gutter) 40px;
+}
+.search-panel[data-open="true"]{display:block}
+.search-inner{max-width:720px;margin:0 auto}
+.search-field{display:flex;align-items:center;gap:14px;border-bottom:1px solid var(--line-strong);padding-bottom:14px}
+.search-field svg{width:20px;height:20px;fill:none;stroke:var(--ink-50);stroke-width:1.6;stroke-linecap:round}
+.search-field input{
+  flex:1;border:0;background:transparent;font-family:var(--serif);font-size:clamp(22px,3vw,30px);
+  color:var(--ink);padding:4px 0;
+}
+.search-field input:focus{outline:none}
+.search-field input::placeholder{color:var(--ink-35)}
+.search-close{
+  border:1px solid var(--line);background:transparent;border-radius:980px;
+  padding:6px 12px;font-size:11px;letter-spacing:.1em;color:var(--ink-50);cursor:pointer;
+}
+.search-close:hover{border-color:var(--line-strong);color:var(--ink)}
+.search-hint{margin:16px 0 0;font-size:var(--fs-xs);color:var(--ink-35);letter-spacing:.02em}
+.search-results{list-style:none;margin:26px 0 0;padding:0;max-height:calc(100vh - 260px);overflow-y:auto}
+.search-results li{border-top:1px solid var(--line)}
+.search-results a{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:baseline;padding:16px 0;color:inherit}
+.search-results a:hover{text-decoration:none}
+.search-results h3{font-family:var(--serif);font-size:var(--fs-md);font-weight:600;margin:0}
+.search-results a:hover h3{color:var(--accent-ink)}
+.search-results .m{font-size:11px;color:var(--ink-35);letter-spacing:.06em;white-space:nowrap}
+.search-results .c{grid-column:1 / -1;font-size:12px;color:var(--ink-50);margin-top:4px}
+.search-empty{padding:30px 0;color:var(--ink-35);font-size:13px}
+@media (max-width:560px){
+  .search-panel{padding-top:calc(var(--nav-h) + 20px)}
+  .search-results{max-height:calc(100vh - 220px)}
+}

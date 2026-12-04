@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-base="../">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>折腾 — 期会</title>
+<meta name="description" content="期会的折腾记录：装机、排查、家里跑的服务。">
+<link rel="stylesheet" href="../css/screen.css">
+<link rel="icon" href="../favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg?v=2">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png?v=2">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f0f10" media="(prefers-color-scheme: dark)">
+<link rel="alternate" type="application/rss+xml" title="期会" href="../feed.xml">
+<script>
+  (function () {
+    var t = null;
+    var m = /[?&]theme=(dark|light)/.exec(location.search);
+    if (m) t = m[1];
+    if (!t) { try { t = localStorage.getItem("yx-theme"); } catch (e) {} }
+    if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", t);
+    document.documentElement.classList.add("js");
+  })();
+</script>
+</head>
+<body id="top">
+
+<a class="sr-only" href="#main">跳到正文</a>
+<yx-nav current="lab"></yx-nav>
+<yx-search></yx-search>
+
+<main id="main">
+
+  <section class="column-head">
+    <div class="wrap">
+      <p class="eyebrow">折腾 · 机位</p>
+      <h1 class="h1">机器、线，和它们出的毛病。</h1>
+      <p class="lede">装过的机器、修掉的毛病、家里跑着的那几个服务。写现象和怎么排掉的，不写地址，也不写账号。</p>
+      <p class="column-meta" id="columnMeta"></p>
+    </div>
+  </section>
+
+  <section class="section tight">
+    <div class="wrap">
+      <div class="column-grid" id="columnGrid" data-column="折腾"></div>
+      <div style="max-width:560px;margin-top:40px">
+        <a class="card no-media" href="../douyin/">
+          <div class="card-body">
+            <div class="meta"><span>工具</span><span class="dot"></span><span>在浏览器里跑</span></div>
+            <h3 class="card-title">拾光 · 无水印保存</h3>
+            <p class="card-excerpt">粘一条抖音 / B站 的分享链接，取回原片。纯前端解析，不存链接也不留记录。</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<yx-footer></yx-footer>
+
+<script defer src="../js/data.js"></script>
+<script defer src="../js/lib.js"></script>
+<script defer src="../js/anim-text.js"></script>
+<script defer src="../js/components/yx-logo.js"></script>
+<script defer src="../js/components/yx-nav.js"></script>
+<script defer src="../js/components/yx-search.js"></script>
+<script defer src="../js/components/yx-footer.js"></script>
+<script defer src="../js/pages/column.js"></script>
+</body>
+</html>

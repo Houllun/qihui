@@ -1,0 +1,92 @@
+/* 影像页 */
+.gallery-head{padding:72px 0 0}
+.gallery-head .h1{font-size:clamp(34px,4.6vw,52px)}
+.gallery-head .lede{max-width:28em}
+.gallery{margin-top:44px}
+@media (max-width:640px){
+  .gallery-head{padding-top:44px}
+}
+
+/* ── 影像时间线（yx-photo-timeline） ── */
+:root{ --r-photo:22px }
+
+.tl{position:relative;padding:6px 0 0}
+.tl-spine{position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--line);transform:translateX(-.5px)}
+.tl-spine i{position:absolute;inset:0;display:block;background:var(--ink-35);transform:scaleY(0);transform-origin:top}
+
+.tl-row{position:relative;display:grid;grid-template-columns:1fr 190px 1fr;align-items:center}
+.tl-side{grid-column:1;justify-self:end;width:100%;padding-right:10px}
+.tl-side.r{grid-column:3;justify-self:start;width:100%;padding-left:10px;padding-right:0}
+
+/* 轴：圆点在线上，日期挂在线的左右两侧 */
+.tl-axis{grid-column:2;position:relative;display:flex;align-items:flex-start;justify-content:center;
+  align-self:start;padding-top:12px;height:auto}
+.tl-dot{width:7px;height:7px;border-radius:50%;background:var(--paper);border:1px solid var(--ink-35);
+  transition:background .5s ease,transform .5s ease,border-color .5s ease}
+.tl-row.near .tl-dot{background:var(--accent);border-color:var(--accent);transform:scale(1.5)}
+.tl-date{position:absolute;top:12px;transform:translateY(-50%);white-space:nowrap;
+  font-size:11.5px;letter-spacing:.03em;color:var(--ink-50);font-variant-numeric:tabular-nums}
+.tl-date.l{right:calc(50% + 13px)}
+.tl-date.r{left:calc(50% + 13px)}
+
+/* 卡片：尺寸递减 + 滚动轻微放大 */
+.tl-card{margin:0;position:relative;width:var(--w,100%);max-width:100%;
+  transform:scale(calc(.9 + .1 * var(--s,0)));transform-origin:center;
+  transition:transform .5s ease}
+.tl-media{all:unset;display:block;position:relative;cursor:pointer;
+  border-radius:var(--r-photo);overflow:hidden;background:var(--paper-2);line-height:0;
+  box-shadow:0 12px 30px -22px rgba(20,16,12,.55)}
+.tl-media img{display:block;width:100%;height:auto}
+.tl-media:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+
+/* 文案在图下方：普通流，不压在照片上 */
+.tl-cap{margin-top:14px;padding:0 2px}
+.tl-cap h3{margin:0 0 5px;font-family:var(--serif);font-weight:600;font-size:clamp(17px,1.5vw,21px);
+  letter-spacing:.01em;color:var(--ink);line-height:1.4}
+.tl-cap p{margin:0;font-size:12.5px;line-height:1.6;color:var(--ink-50)}
+
+/* 窄屏（手机）：单列瀑布流，时间轴贴最左，日期独占一行 */
+@media (max-width:640px){
+  .tl{padding-top:2px}
+  .tl-spine{left:5px}
+  .tl-row{display:block;position:relative;padding-left:30px}
+  /* 轴：左边一根线 + 一个点，日期跟在点后面，占满整行宽度 */
+  .tl-axis{position:absolute;left:0;top:0;width:100%;height:auto;display:flex;
+    align-items:center;justify-content:flex-start;gap:9px;padding:0}
+  .tl-dot{flex:0 0 auto}
+  .tl-date,.tl-date.l,.tl-date.r{position:static;left:auto;right:auto;transform:none;
+    font-size:10.5px;letter-spacing:.03em}
+  /* 卡片整体右移，左边缘离时间线 30px，不会压住日期 */
+  .tl-side,.tl-side.r{width:100%!important;padding:30px 0 0;text-align:left;justify-self:auto}
+  .tl-card{width:100%!important;transform:none}
+  .tl-cap{padding:0}
+  .tl-card,.tl-media{border-radius:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  .tl-card{transform:none}
+}
+
+/* 桌面轻微悬停放大（只动 transform，不改布局）；移动端点按看大图 */
+.tl-media img{transition:transform .45s cubic-bezier(.19,1,.22,1)}
+@media (hover:hover) and (pointer:fine){
+  .tl-media:hover img{transform:scale(1.012);transition-delay:.18s}
+}
+
+/* 年份筛选 + 分段加载 */
+.tl-years{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.tl-year{
+  appearance:none;border:1px solid var(--line);background:none;color:var(--ink-50);
+  font-family:var(--mono);font-size:11px;letter-spacing:.06em;padding:6px 12px;border-radius:999px;
+  cursor:pointer;transition:color .2s ease,border-color .2s ease;
+}
+.tl-year:hover{color:var(--ink);border-color:var(--ink-35)}
+.tl-year.is-on{color:var(--paper);background:var(--ink);border-color:var(--ink)}
+.tl-foot{display:flex;justify-content:center;margin:clamp(28px,5vh,48px) 0 0}
+.tl-more{
+  appearance:none;border:1px solid var(--line-strong);background:none;color:var(--ink);
+  font-family:var(--sans);font-size:13px;letter-spacing:.04em;padding:13px 26px;border-radius:999px;
+  cursor:pointer;transition:background .2s ease,color .2s ease,border-color .2s ease;
+}
+.tl-more:hover{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.tl-end{margin:36px 0 0;text-align:center;font-family:var(--mono);font-size:11px;
+  letter-spacing:.1em;color:var(--ink-35)}

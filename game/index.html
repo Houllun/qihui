@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-base="../">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>游戏 — 期会</title>
+<meta name="description" content="期会的游戏日常：鸣潮的角色与抽卡，以及单机、Steam 上的通关记录。">
+<link rel="stylesheet" href="../css/screen.css">
+<link rel="icon" href="../favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg?v=2">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png?v=2">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f0f10" media="(prefers-color-scheme: dark)">
+<link rel="alternate" type="application/rss+xml" title="期会" href="../feed.xml">
+<script>
+  (function () {
+    var t = null;
+    var m = /[?&]theme=(dark|light)/.exec(location.search);
+    if (m) t = m[1];
+    if (!t) { try { t = localStorage.getItem("yx-theme"); } catch (e) {} }
+    if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", t);
+    document.documentElement.classList.add("js");
+  })();
+</script>
+</head>
+<body id="top">
+
+<a class="sr-only" href="#main">跳到正文</a>
+<yx-nav current="game"></yx-nav>
+<yx-search></yx-search>
+
+<main id="main" class="game-page">
+
+  <section class="game-head">
+    <div class="wrap">
+      <p class="eyebrow">游戏 · 日常</p>
+      <h1 class="h1">潮汐与回响</h1>
+      <p class="game-blessing">潮汐涨落无数次，但我一直会等你回来——欢迎回家，漂泊者。</p>
+    </div>
+  </section>
+
+  <section class="game-block" id="wuwa">
+    <div class="wrap">
+      <div class="block-head reveal">
+        <div>
+          <p class="eyebrow">01 / 鸣潮</p>
+          <h2 class="h2">漂泊者的轨迹</h2>
+        </div>
+        <span class="block-note">每一次共鸣，都会在潮汐里留下回响。</span>
+      </div>
+
+      <div class="card-grid card-grid--wuwa reveal">
+
+        <a class="gcard gcard--feature" href="../game-detail/?id=doublegold">
+          <figure>
+            <img src="../assets/img/game/doublegold.jpg" alt="抽卡结果界面：十连里两个金同时亮起" loading="lazy">
+          </figure>
+          <div class="gcard-body">
+            <p class="gcard-kicker">抽卡 · 双金</p>
+            <h3>你怎么知道我双金了</h3>
+            <p class="gcard-desc">抽卡玄学第一条：先把手机扣在桌上，数到十再翻过来。那天翻过来，两个金一起亮着，我先愣了三秒才开始喊。</p>
+          </div>
+        </a>
+
+        <a class="gcard gcard--char" href="../game-detail/?id=aimisi">
+          <figure>
+            <img src="../assets/img/game/aimisi.jpg" alt="爱弥斯立绘：粉发少女趴卧着看向镜头" loading="lazy">
+          </figure>
+          <div class="gcard-body">
+            <p class="gcard-kicker">共鸣者 · 爱弥斯</p>
+            <h3>爱弥斯</h3>
+            <p class="gcard-desc">抽她的时候刚好在下雨，我一边擦屏幕一边点十连。粉色的那一帧弹出来，窗外的雨声忽然就变得很好听。</p>
+          </div>
+        </a>
+
+        <a class="gcard gcard--char" href="../game-detail/?id=fuluoluo">
+          <figure>
+            <img src="../assets/img/game/fuluoluo.jpg" alt="弗洛洛立绘：红裙角色站在发光的魔法阵上" loading="lazy">
+          </figure>
+          <div class="gcard-body">
+            <p class="gcard-kicker">共鸣者 · 弗洛洛</p>
+            <h3>弗洛洛</h3>
+            <p class="gcard-desc">红线、魔法阵、白头发。抽到之后我在角色界面站了十分钟，就为了看裙摆上的火怎么飘。</p>
+          </div>
+        </a>
+
+        <a class="gcard gcard--char" href="../game-detail/?id=shouan">
+          <figure>
+            <img src="../assets/img/game/shouan.jpg" alt="守岸人立绘：白发少女漂浮在星空与深色巨构之间" loading="lazy">
+          </figure>
+          <div class="gcard-body">
+            <p class="gcard-kicker">共鸣者 · 守岸人</p>
+            <h3>守岸人</h3>
+            <p class="gcard-desc">星海那张立绘太安静了，安静到我舍不得跳过抽卡动画。后来才知道，运气是会花完的。</p>
+          </div>
+        </a>
+
+        <a class="gcard gcard--char" href="../game-detail/?id=xinyuehu">
+          <figure>
+            <img src="../assets/img/game/xinyuehu.jpg" alt="心月狐立绘：两位少女在灯会与烟花下" loading="lazy">
+          </figure>
+          <div class="gcard-body">
+            <p class="gcard-kicker">共鸣者 · 心月狐</p>
+            <h3>心月狐</h3>
+            <p class="gcard-desc">灯会和烟花，第一眼以为是壁纸。真正用起来才发现，她的技能比海报还花哨。</p>
+          </div>
+        </a>
+
+        <a class="gcard gcard--char" href="../game-detail/?id=moning">
+          <figure>
+            <img src="../assets/img/game/moning.jpg" alt="莫宁立绘：白发红眼少女抱膝坐在书堆旁" loading="lazy">
+          </figure>
+          <div class="gcard-body">
+            <p class="gcard-kicker">共鸣者 · 莫宁</p>
+            <h3>莫宁</h3>
+            <p class="gcard-desc">白底、光环、一堆书。抽到她那天我把桌面换成了这张图，然后盯着看了很久。</p>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="game-block" id="steam">
+    <div class="wrap">
+      <div class="block-head reveal">
+        <div>
+          <p class="eyebrow">02 / 单机与 Steam</p>
+          <h2 class="h2">爬塔记录</h2>
+        </div>
+        <span class="block-note">碎星海之外，还有无数座高塔等着攀登。</span>
+      </div>
+
+      <div class="card-grid card-grid--steam reveal">
+
+        <a class="gcard" href="../game-detail/?id=hunter-a3">
+          <figure>
+            <img src="../assets/img/game/hunter-a3.jpg" alt="猎人 A3 通关截图：绿斗篷角色在遗迹里" loading="lazy">
+          </figure>
+          <div class="gcard-body">
+            <p class="gcard-kicker">通关 · 猎人</p>
+            <h3>猎人 A3 通关</h3>
+            <p class="gcard-desc">最后一层只剩 22 血，靠一瓶药水撑过去；出来手是抖的，还是想再来一把。</p>
+          </div>
+        </a>
+
+        <a class="gcard" href="../game-detail/?id=hunter-2">
+          <figure>
+            <img src="../assets/img/game/hunter-2.jpg" alt="猎人二通截图：绿斗篷角色与金发持杖角色对峙" loading="lazy">
+          </figure>
+          <div class="gcard-body">
+            <p class="gcard-kicker">通关 · 猎人</p>
+            <h3>猎人 二通</h3>
+            <p class="gcard-desc">第二次通关反而更慢。地图绕远、牌抓得乱，但那一句「啊啊！死吧！！」我记得很清楚。</p>
+          </div>
+        </a>
+
+        <a class="gcard" href="../game-detail/?id=sts2first">
+          <figure>
+            <img src="../assets/img/game/sts2first.jpg" alt="杀戮尖塔 2 首通截图：地下遗迹里的探索界面" loading="lazy">
+          </figure>
+          <div class="gcard-body">
+            <p class="gcard-kicker">首通 · 杀戮尖塔 2</p>
+            <h3>杀戮尖塔 2 首通</h3>
+            <p class="gcard-desc">首通那晚打到第三回合只剩 1 血，能量见底，手里三张牌一张都打不出去——然后它死了。</p>
+          </div>
+        </a>
+
+        <a class="gcard" href="../game-detail/?id=jijixianxian">
+          <figure>
+            <img src="../assets/img/game/jijixianxian.jpg" alt="极极又限限截图：牌桌上的巨型紫色怪物" loading="lazy">
+          </figure>
+          <div class="gcard-body">
+            <p class="gcard-kicker">记录 · 爬塔</p>
+            <h3>极极又限限</h3>
+            <p class="gcard-desc">名字是随手起的，记录是认真打的：这一层清完，下一层的怪已经比我先到了。</p>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<yx-footer></yx-footer>
+
+<script defer src="../js/data.js"></script>
+<script defer src="../js/lib.js"></script>
+<script defer src="../js/anim-text.js"></script>
+<script defer src="../js/components/yx-logo.js"></script>
+<script defer src="../js/components/yx-nav.js"></script>
+<script defer src="../js/components/yx-search.js"></script>
+<script defer src="../js/components/yx-footer.js"></script>
+<script defer src="../js/pages/game.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+/* yx-nav — 玻璃吸顶导航 + 移动抽屉 + 搜索/主题开关 */
+yx-nav{position:sticky;top:0;z-index:120}
+.nav{
+  height:var(--nav-h);
+  background:var(--nav-glass);
+  -webkit-backdrop-filter:saturate(180%) blur(18px);
+  backdrop-filter:saturate(180%) blur(18px);
+  border-bottom:1px solid transparent;
+  transition:border-color .3s ease,background .3s ease;
+}
+.nav.is-stuck{border-bottom-color:var(--line)}
+.nav-inner{
+  max-width:var(--max);margin:0 auto;height:100%;padding:0 var(--gutter);
+  display:flex;align-items:center;gap:32px;
+}
+.brand{
+  display:inline-flex;align-items:center;gap:10px;
+  color:var(--ink);text-decoration:none;white-space:nowrap;
+}
+.brand:hover{text-decoration:none}
+/* 品牌图形：颜色由 --logo-ink / --logo-red 控制（见 components/logo.css） */
+.brand-mark{flex:none}
+.brand .brand-cn{font-family:var(--serif);font-size:20px;font-weight:600;letter-spacing:.16em}
+.brand .brand-en{font-family:var(--mono);font-size:9px;letter-spacing:.22em;color:var(--ink-50);text-transform:uppercase}
+.nav-links{display:flex;align-items:center;gap:26px;margin-left:auto}
+.nav-links a{
+  font-size:13px;letter-spacing:.03em;color:var(--ink-70);text-decoration:none;
+  padding:6px 0;position:relative;transition:color .18s ease;
+}
+.nav-links a::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--accent);
+  transform:scaleX(0);transform-origin:left;transition:transform .22s ease;
+}
+.nav-links a:hover{color:var(--ink);text-decoration:none}
+.nav-links a:hover::after,.nav-links a[aria-current="page"]::after{transform:scaleX(1)}
+.nav-links a[aria-current="page"]{color:var(--ink)}
+.nav-tools{display:flex;align-items:center;gap:4px;margin-left:6px}
+.icon-btn{
+  width:38px;height:38px;border-radius:50%;border:0;background:transparent;color:var(--ink-70);
+  display:inline-flex;align-items:center;justify-content:center;cursor:pointer;
+  transition:background .18s ease,color .18s ease;
+}
+.icon-btn:hover{background:var(--accent-soft);color:var(--ink)}
+.icon-btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.menu-btn{display:none}
+.theme-btn .icon-moon{display:none}
+[data-theme="dark"] .theme-btn .icon-sun{display:none}
+[data-theme="dark"] .theme-btn .icon-moon{display:block}
+
+/* 抽屉 */
+.drawer{
+  position:fixed;inset:0;z-index:110;
+  background:var(--paper);
+  padding:calc(var(--nav-h) + 28px) var(--gutter) 40px;
+  transform:translateY(-100%);opacity:0;pointer-events:none;
+  transition:transform .4s cubic-bezier(.4,0,.2,1),opacity .3s ease;
+  overflow-y:auto;
+}
+.drawer[data-open="true"]{transform:none;opacity:1;pointer-events:auto}
+.drawer a.drawer-link{
+  display:flex;align-items:baseline;justify-content:space-between;gap:16px;
+  padding:20px 0;border-bottom:1px solid var(--line);
+  font-family:var(--serif);font-size:26px;font-weight:600;letter-spacing:.04em;color:var(--ink);
+}
+.drawer a.drawer-link:hover{text-decoration:none;color:var(--accent-ink)}
+.drawer a.drawer-link:first-child{border-top:1px solid var(--line)}
+.drawer a.drawer-link span{font-family:var(--mono);font-size:10px;letter-spacing:.2em;color:var(--ink-35)}
+.drawer-foot{margin-top:26px;display:flex;gap:18px;flex-wrap:wrap}
+.drawer-foot a{font-size:13px;color:var(--ink-50)}
+
+@media (max-width:860px){
+  .nav-links{display:none}
+  .menu-btn{display:inline-flex}
+  .nav-tools{margin-left:auto}
+  .brand .brand-en{display:none}
+}
+
+/* 导航栏：地点 · 天气 · 时间 */
+.nav-now{display:flex;align-items:center;gap:16px;margin-left:28px;
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:var(--ink-50);
+  font-variant-numeric:tabular-nums;white-space:nowrap}
+.nav-now .n-place{color:var(--ink-70);letter-spacing:.1em}
+.nav-now .n-weather:empty{display:none}
+.nav-now .n-time{color:var(--ink-35)}
+@media (max-width:700px){ .nav-now{display:none} }

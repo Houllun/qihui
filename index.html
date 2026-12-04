@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-base="./">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>期会</title>
+<meta name="description" content="期会：行走、日常、光影与书桌。侯仑的文章与照片。">
+<link rel="stylesheet" href="css/screen.css">
+<link rel="icon" href="favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg?v=2">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png?v=2">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f0f10" media="(prefers-color-scheme: dark)">
+<link rel="alternate" type="application/rss+xml" title="期会" href="feed.xml">
+<script>
+  (function () {
+    var t = null;
+    var m = /[?&]theme=(dark|light)/.exec(location.search);
+    if (m) t = m[1];
+    if (!t) { try { t = localStorage.getItem("yx-theme"); } catch (e) {} }
+    if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", t);
+    document.documentElement.classList.add("js");
+  })();
+</script>
+</head>
+<body id="top">
+
+<a class="sr-only" href="#main">跳到正文</a>
+<yx-nav current="home"></yx-nav>
+<yx-search></yx-search>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">自 2026 年至今</p>
+        <h1 class="h1"><span class="line" style="--i:0"><i>慢一点，</i></span><span class="line" style="--i:1"><i>才看得见。</i></span></h1>
+        <p class="hero-blessing">山高路远，来日方长，有缘江湖再见。</p>
+        <p class="lede">这里放一些走路时看见的东西：一段水声、一杯没喝完的咖啡、一棵突然被光照亮的树。写得不快，但都真的发生过。</p>
+        <div class="cta-row">
+          <a class="btn" href="archive/">读所有文章</a>
+          <a class="btn btn-ghost" href="about/">这是谁</a>
+        </div>
+        <blockquote class="hero-quote">
+          “结庐在人境，而无车马喧。”
+          <cite>陶渊明《饮酒·其五》</cite>
+        </blockquote>
+      </div>
+      <figure class="hero-photo">
+        <div class="frame">
+          <img src="assets/img/cabin.jpg" alt="湿地上的茅草顶木屋，门前有玻璃护栏的露台，傍晚薄雾" width="1800" height="1349">
+        </div>
+        <figcaption><b>水上木屋</b> · 湿地，2026 年 10 月 19 日 · 傍晚六点四十分</figcaption>
+      </figure>
+      <div class="hero-stats" id="heroStats">
+        <div class="stat"><b>18</b>篇文章</div>
+        <div class="stat"><b>18</b>张照片</div>
+        <div class="stat"><b>10</b>个游戏</div>
+        <div class="stat"><b>2026</b>写到现在</div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="now-strip reveal" id="nowStrip"></div>
+    </div>
+  </section>
+
+  <section class="section tight" id="latest">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">最新</p>
+          <h2 class="h2">最近写下的</h2>
+        </div>
+        <a class="link-more" href="archive/">全部文章</a>
+      </div>
+      <yx-post-list mode="latest" limit="5" layout="arc"></yx-post-list>
+    </div>
+  </section>
+
+  <section class="section paper2" id="featured">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">精选</p>
+          <h2 class="h2">值得停一下的几篇</h2>
+        </div>
+      </div>
+      <div class="featured" id="featuredGrid"></div>
+    </div>
+  </section>
+
+  <section class="section tight closing">
+    <div class="wrap">
+      <p class="closing-line">这里没有更新计划，想到了就写，拍到了就放上来。<a href="about/">关于这个站 →</a></p>
+    </div>
+  </section>
+
+</main>
+
+<yx-footer></yx-footer>
+
+<script defer src="js/data.js"></script>
+<script defer src="js/lib.js"></script>
+<script defer src="js/anim-text.js"></script>
+<script defer src="js/components/yx-logo.js"></script>
+<script defer src="js/components/yx-nav.js"></script>
+<script defer src="js/components/yx-search.js"></script>
+<script defer src="js/components/yx-footer.js"></script>
+<script defer src="js/components/yx-post-list.js"></script>
+<script defer src="js/pages/home.js"></script>
+</body>
+</html>

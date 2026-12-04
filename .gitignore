@@ -1,0 +1,16 @@
+# 系统垃圾
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 临时文件（_p.png 是早期截图，未被页面引用）
+_p.png
+*.tmp
+
+# 早期改稿的 .bak 备份，不进仓库
+.backup/

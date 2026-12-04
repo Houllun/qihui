@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-base="../">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>文章 — 期会</title>
+<meta name="description" content="期会的一篇文章。">
+<link rel="stylesheet" href="../css/screen.css">
+<link rel="icon" href="../favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg?v=2">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png?v=2">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f0f10" media="(prefers-color-scheme: dark)">
+<link rel="alternate" type="application/rss+xml" title="期会" href="../feed.xml">
+<script>
+  (function () {
+    var t = null;
+    var m = /[?&]theme=(dark|light)/.exec(location.search);
+    if (m) t = m[1];
+    if (!t) { try { t = localStorage.getItem("yx-theme"); } catch (e) {} }
+    if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", t);
+    document.documentElement.classList.add("js");
+  })();
+</script>
+</head>
+<body id="top">
+
+<a class="sr-only" href="#main">跳到正文</a>
+<yx-nav></yx-nav>
+<yx-search></yx-search>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<main id="main">
+
+  <div class="wrap">
+    <a class="back-link" id="postBack" href="../archive/"><span class="back-arrow" aria-hidden="true">←</span>返回文章</a>
+    <header class="article-head" id="articleHead"></header>
+  </div>
+
+  <div class="wrap">
+    <div class="article-cover" id="articleCover"></div>
+  </div>
+
+  <div class="wrap article-body">
+    <div class="article-grid">
+      <aside class="toc" id="toc" aria-label="本文目录"></aside>
+      <article class="prose" id="prose"></article>
+    </div>
+  </div>
+
+  <div class="wrap narrow">
+    <div class="article-foot" id="articleFoot"></div>
+    <div id="commentsWrap"></div>
+  </div>
+
+</main>
+
+<yx-reading-bar id="readingBar"></yx-reading-bar>
+<yx-footer></yx-footer>
+
+<script defer src="../js/data.js"></script>
+<script defer src="../js/lib.js"></script>
+<script defer src="../js/anim-text.js"></script>
+<script defer src="../js/components/yx-logo.js"></script>
+<script defer src="../js/components/yx-nav.js"></script>
+<script defer src="../js/components/yx-search.js"></script>
+<script defer src="../js/components/yx-reading-bar.js"></script>
+<script defer src="../js/components/yx-comments.js"></script>
+<script defer src="../js/components/yx-footer.js"></script>
+<script defer src="../js/pages/post.js"></script>
+</body>
+</html>

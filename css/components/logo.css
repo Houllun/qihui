@@ -1,0 +1,25 @@
+/* ============================================================
+   logo.css — 全站标志 <yx-logo size="30">
+   内联 SVG（js/components/yx-logo.js 注入 symbol），颜色只由两个变量控制：
+     浅色  --logo-ink: #425066 黛蓝   --logo-red: #82111F 殷红
+     深色  --logo-ink: #D4E5EF 月白   --logo-red: #82111F 殷红
+   切主题时 fill 本身参与过渡，所以颜色是实时、平滑过去的，不是换图。
+   ============================================================ */
+yx-logo,
+.yx-logo{
+  display:inline-block;
+  width:var(--logo-size,30px);
+  height:var(--logo-size,30px);
+  flex:none;
+  fill:var(--logo-ink);
+  transition:fill .38s ease;
+}
+yx-logo svg,
+.yx-logo svg{display:block;width:100%;height:100%}
+
+/* 导航：图形和「期会」垂直居中对齐 */
+.brand-mark{flex:none}
+
+@media (prefers-reduced-motion:reduce){
+  yx-logo,.yx-logo{transition:none}
+}
