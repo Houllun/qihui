@@ -1,11 +1,11 @@
 # 期会 · QIHUI
 
-纸白底、宋体标题、陶土红点缀的中文个人博客：文章、影像、游戏记录、折腾与阳台。
+纸白底、宋体标题、陶土红点缀的中文个人博客。
 
-纯静态，无框架、无构建、无后端。所有页面都是手写的 HTML + 原生 `customElements` 组件，
+纯静态，无框架、无构建、无后端。所有页面都是 HTML + 原生 `customElements` 组件，
 内容集中在 `js/data.js` 一个文件里（18 篇文章 / 18 张照片 / 10 条游戏记录 / 6 个栏目）。
 
-线上的样子：<https://houllun.github.io/qihui/>（自定义域名 `houlun.link`）。
+线上的样子：<https://houllun.github.io/qihui/>。
 
 ## 几条不变量
 
